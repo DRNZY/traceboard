@@ -1,5 +1,12 @@
 # Traceboard
 
+<p>
+![Go](https://img.shields.io/badge/-Go-D9241C?style=for-the-badge&logo=go&logoColor=white&labelColor=0B0B0B)
+![SQLite](https://img.shields.io/badge/-SQLite-D9241C?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=0B0B0B)
+![OpenTelemetry](https://img.shields.io/badge/-OpenTelemetry-D9241C?style=for-the-badge&logo=opentelemetry&logoColor=white&labelColor=0B0B0B)
+</p>
+
+
 Local-first observability for coding-agent runs. Traceboard records what
 OpenCode, Claude Code, Codex, Antigravity, and Gemini CLI did, normalizes it into
 one versioned event model, and shows a searchable run index with a detailed
@@ -70,9 +77,9 @@ and names anything that was withheld.
 
 - Binds to loopback only. Rejects a non-loopback address at startup.
 - Redaction runs before any database, search index, spool, quarantine, log, or
-  export write.
+ export write.
 - Captured content is rendered as inert text under a strict Content Security
-  Policy. No external script, font, or image is ever loaded.
+ Policy. No external script, font, or image is ever loaded.
 - See [docs/privacy.md](docs/privacy.md) for the full boundary.
 
 ## Build from source
@@ -86,13 +93,13 @@ make verify     # everything above, plus race, browser, and integration suites
 
 ## Documentation
 
-- [docs/architecture.md](docs/architecture.md) — how a captured event becomes a
-  timeline row
-- [docs/privacy.md](docs/privacy.md) — the security and redaction boundary
-- [docs/compatibility.md](docs/compatibility.md) — per-source versions and known
-  capture gaps
-- [docs/setup.md](docs/setup.md) — first run, capture modes, systemd
-- [docs/recovery.md](docs/recovery.md) — offline spools, restarts, repairs
+- [docs/architecture.md](docs/architecture.md), how a captured event becomes a
+ timeline row
+- [docs/privacy.md](docs/privacy.md), the security and redaction boundary
+- [docs/compatibility.md](docs/compatibility.md), per-source versions and known
+ capture gaps
+- [docs/setup.md](docs/setup.md), first run, capture modes, systemd
+- [docs/recovery.md](docs/recovery.md), offline spools, restarts, repairs
 
 ## Licence and attribution
 
