@@ -1,10 +1,9 @@
 # Traceboard
 
-<p>
 ![Go](https://img.shields.io/badge/-Go-D9241C?style=for-the-badge&logo=go&logoColor=white&labelColor=0B0B0B)
 ![SQLite](https://img.shields.io/badge/-SQLite-D9241C?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=0B0B0B)
 ![OpenTelemetry](https://img.shields.io/badge/-OpenTelemetry-D9241C?style=for-the-badge&logo=opentelemetry&logoColor=white&labelColor=0B0B0B)
-</p>
+
 
 
 Local-first observability for coding-agent runs. Traceboard records what
